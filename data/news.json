@@ -1,7 +1,28 @@
 {
-  "lastUpdate": "2026-11-30 23:55 UTC",
+  "lastUpdate": "2026-12-01 05:16 UTC",
   "totalArticles": 30,
   "news": [
+    {
+      "title": "“Una verdadera masacre laboral”: Denuncian más de 80 despidos de funcionarios en la Subsecretaría de Prevención del Delito",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Tue, 01 Dec 2026 02:01:49 +0000",
+      "url": "https://www.theclinic.cl/2026/11/30/una-verdadera-masacre-laboral-denuncian-mas-de-80-despidos-de-funcionarios-en-la-subsecretaria-de-prevencion-del-delito/"
+    },
+    {
+      "title": "Cobraron $1,5 millones a dos turistas por un viaje de 900 metros: Detienen por estafa a falsos transportistas en el Aeropuerto de Santiago",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Tue, 01 Dec 2026 01:27:59 +0000",
+      "url": "https://www.theclinic.cl/2026/11/30/les-cobraron-15-millones-a-dos-turistas-por-un-viaje-de-900-metros-detienen-a-dos-falsos-transportistas-por-estafa-en-el-aeropuerto-de-santiago/"
+    },
+    {
+      "title": "“Nos da tranquilidad, pero no hay satisfacción”: La reflexión de Fernando Rabat tras ser rechazada su Acusación Constitucional en la Cámara Baja",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Tue, 01 Dec 2026 00:35:28 +0000",
+      "url": "https://www.theclinic.cl/2026/11/30/nos-da-tranquilidad-pero-no-hay-satisfaccion-la-reflexion-de-fernando-rabat-tras-ser-rechazada-su-acusacion-constitucional-en-la-camara-baja/"
+    },
     {
       "title": "Argentina presenta denuncia por “violación de espacio aéreo” contra empresa que sobrevoló desde las Malvinas hasta Punta Arenas",
       "source": "The Clinic",
@@ -52,25 +73,39 @@
       "url": "https://www.theclinic.cl/2026/11/30/paes-2026-cpech-preuniversitarios/"
     },
     {
-      "title": "Oposición fracasa en acusación constitucional contra Rabat: abstenciones del PDG fueron clave en el resultado",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Mon, 30 Nov 2026 21:27:55 +0000",
-      "url": "https://www.theclinic.cl/2026/11/30/oposicion-fracasa-en-acusacion-constitucional-contra-rabat-abstenciones-del-pdg-fueron-clave-en-el-resultado/"
+      "title": "Gary Medel que no juega hace más de cuatro meses por decisión técnica: \"estoy frustrado con el momento que estoy viviendo, no quiero terminar mi carrera de esta forma\"",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Tue, 01 Dec 2026 00:51:22 -0300",
+      "url": "https://cambio21.cl/deportes/gary-medel-que-no-juega-hace-mas-de-cuatro-meses-por-decision-tecnica-estoy-frustrado-con-el-momento-que-estoy-viviendo-no-quiero-terminar-mi-carrera-de-esta-forma-6b0e43b8ce4ea95eb8203777"
     },
     {
-      "title": "Cómo elegir pan de Pascua y cola de mono según lo que te gusta",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Mon, 30 Nov 2026 21:18:37 +0000",
-      "url": "https://www.theclinic.cl/2026/11/30/elegir-pan-de-pascua-cola-de-mono/"
+      "title": "Nuevas criptomonedas en el mercado: cómo analizar listados y evaluar proyectos antes de invertir",
+      "source": "Cambio21",
+      "category": "mercados",
+      "published": "Tue, 01 Dec 2026 00:21:51 -0300",
+      "url": "https://cambio21.cl/tendencias/nuevas-criptomonedas-en-el-mercado-como-analizar-listados-y-evaluar-proyectos-antes-de-invertir-6b0df19d829fbe74b5385c84"
     },
     {
-      "title": "Ryan Gosling entra al universo de “Star Wars” y toma los mandos de un caza estelar en el primer tráiler de “Star Wars: Starfighter”",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Mon, 30 Nov 2026 21:05:00 +0000",
-      "url": "https://www.theclinic.cl/2026/11/30/ryan-gosling-entra-al-universo-de-star-wars-y-toma-los-mandos-de-un-caza-estelar-en-el-primer-trailer-de-star-wars-starfighter/"
+      "title": "\"Nos da tranquilidad, pero no satisfacción\": Ministro Rabat tras rechazo de acusación constitucional en su contra",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Tue, 01 Dec 2026 00:18:45 -0300",
+      "url": "https://cambio21.cl/pais/nos-da-tranquilidad-pero-no-satisfaccion-ministro-rabat-tras-rechazo-de-acusacion-constitucional-en-su-contra-6b0e3b6ece4ea95eb8203774"
+    },
+    {
+      "title": "Gobierno de Milei denuncia violación del espacio aéreo argentino por vuelo no autorizado entre Punta Arenas y las Malvinas",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Mon, 30 Nov 2026 23:59:44 -0300",
+      "url": "https://cambio21.cl/pais/gobierno-de-milei-denuncia-violacion-del-espacio-aereo-argentino-por-vuelo-no-autorizado-entre-punta-arenas-y-las-malvinas-6b0e34a578b2fc7c7159c257"
+    },
+    {
+      "title": "Cómo votaron la Acusación contra Rabat, los/as diputados/as por los que usted sufragó hace un año. Vea la lista completa donde el PDG jugó un rol decisivo",
+      "source": "Cambio21",
+      "category": "economia",
+      "published": "Mon, 30 Nov 2026 22:26:02 -0300",
+      "url": "https://cambio21.cl/politica/como-votaron-la-acusacion-contra-rabat-los-as-diputados-as-por-los-que-usted-sufrago-hace-un-ano-vea-la-lista-completa-donde-el-pdg-jugo-un-rol-decisivo-6b0e1307579e3523a3084b33"
     },
     {
       "title": "Solo por dos votos fue rechazada la acusación constitucional contra el ministro de Justicia Fernando Rabat. 75 votos a favor, 69 en contra y 9 abstenciones, entre ellos, 3 diputados del PDG. Los nombres",
@@ -176,41 +211,6 @@
       "category": "politica",
       "published": "Mon, 30 Nov 2026 00:53:42 -0300",
       "url": "https://cambio21.cl/pais/eduardo-frei-evita-evaluar-al-gobierno-de-kast-pero-califica-los-ultimos-10-anos-de-chile-como-un-periodo-muy-flojo-6b0cf2aa81aec7281a2f6367"
-    },
-    {
-      "title": "Fallece a los 113 años Rosa Laura Torres Barra, la mujer más longeva de Chile",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Mon, 30 Nov 2026 00:35:38 -0300",
-      "url": "https://cambio21.cl/tendencias/fallece-a-los-113-anos-rosa-laura-torres-barra-la-mujer-mas-longeva-de-chile-6b0cedca81aec7281a2f6363"
-    },
-    {
-      "title": "Kast felicita a Feijóo y Abascal tras resultados electorales: “Los españoles han pedido un cambio”",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Mon, 30 Nov 2026 00:17:24 -0300",
-      "url": "https://cambio21.cl/politica/kast-felicita-a-feijoo-y-abascal-tras-resultados-electorales-los-espanoles-han-pedido-un-cambio-6b0cea45d396a1183f4c9633"
-    },
-    {
-      "title": "Probable nuevo Presidente del Gobierno Alberto Núñez Feijóo celebra triunfo del PP en España y promete gobernar \"sin revanchas\"",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Mon, 30 Nov 2026 00:09:30 -0300",
-      "url": "https://cambio21.cl/el-mundo/probable-nuevo-presidente-del-gobierno-alberto-nunez-feijoo-celebra-triunfo-del-pp-en-espana-y-promete-gobernar-sin-revanchas-6b0ce83d2c341e75444445c4"
-    },
-    {
-      "title": "El socialista Pedro Sánchez admite su derrota electoral y felicita al líder del PP Alberto Núñez Feijóo",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Sun, 29 Nov 2026 21:06:41 -0300",
-      "url": "https://cambio21.cl/el-mundo/el-socialista-pedro-sanchez-admite-su-derrota-electoral-y-felicita-al-lider-del-pp-alberto-nunez-feijoo-6b0cbd25da164b718d67387e"
-    },
-    {
-      "title": "La derecha y la extrema derecha ganan las elecciones en España contra los socialistas: Núñez Feijóo será el nuevo Presidente de gobierno reemplazando a Pedro Sánchez",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Sun, 29 Nov 2026 20:00:03 -0300",
-      "url": "https://cambio21.cl/el-mundo/la-derecha-y-la-extrema-derecha-ganan-las-elecciones-en-espana-contra-los-socialistas-nunez-feijoo-sera-el-nuevo-presidente-de-gobierno-reemplazando-a-pedro-sanchez-6b0ca1765adc7568d74adf15"
     }
   ]
 }
