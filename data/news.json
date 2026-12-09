@@ -1,7 +1,14 @@
 {
-  "lastUpdate": "2026-12-09 01:02 UTC",
+  "lastUpdate": "2026-12-09 04:02 UTC",
   "totalArticles": 30,
   "news": [
+    {
+      "title": "Detienen en Argentina a los hermanos Ñanco, principales sospechosos del crimen del estudiante de derecho UC Maximiliano Rosas",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Wed, 09 Dec 2026 02:05:40 +0000",
+      "url": "https://www.theclinic.cl/2026/12/08/detienen-en-argentina-a-los-hermanos-nanco-principales-sospechosos-del-crimen-del-estudiante-de-derecho-uc-maximiliano-rosas/"
+    },
     {
       "title": "Reiteradas tomas y un proyecto que no llegó a puerto: la historia de la casona patrimonial abandonada en el centro de Santiago que suma tres incendios",
       "source": "The Clinic",
@@ -66,11 +73,32 @@
       "url": "https://www.theclinic.cl/2026/12/07/fue-subsecretario-de-vivienda-durante-pinera-ii-quien-es-guillermo-rolando-el-ingeniero-civil-que-reemplazaria-a-ivan-poduje-en-el-minvu/"
     },
     {
-      "title": "A la espera de conocer el GOTY: revista Rolling Stone publicó el ranking de los 30 mejores videojuegos del 2026",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Tue, 08 Dec 2026 00:41:35 +0000",
-      "url": "https://www.theclinic.cl/2026/12/07/a-la-espera-de-conocer-el-goty-revista-rolling-stone-publico-el-ranking-de-los-30-mejores-videojuegos-del-2026/"
+      "title": "Abogada querellante pide al gobierno agilizar expulsión de hermanos Ñanco de Argentina. Ministro de Seguridad: Que pronto pisen suelo chileno",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Wed, 09 Dec 2026 03:57:41 +0000",
+      "url": "https://cambio21.cl/uncategorized/abogada-querellante-pide-al-gobierno-agilizar-expulsion-de-hermanos-nanco-de-argentina-ministro-de-seguridad-que-pronto-pisen-suelo-chileno"
+    },
+    {
+      "title": "Detuvieron en ciudad fronteriza de Argentina a hermanos Ñanco Pérez, principales sospechosos del crimen del estudiante de la UC Maximiliano Rosas",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Wed, 09 Dec 2026 03:34:34 +0000",
+      "url": "https://cambio21.cl/uncategorized/detuvieron-en-ciudad-fronteriza-de-argentina-a-hermanos-nanco-perez-principales-sospechosos-del-crimen-del-estudiante-de-la-uc-maximiliano-rosas"
+    },
+    {
+      "title": "Perú se arma: ¿Contra quién? Compró 24 aviones F-16 a Estados Unidos por US$3.500 millones",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Wed, 09 Dec 2026 01:20:46 +0000",
+      "url": "https://cambio21.cl/uncategorized/peru-se-arma-contra-quien-compro-24-aviones-f-16-a-estados-unidos-por-us3-500-millones"
+    },
+    {
+      "title": "Crimen de estudiante de la UC Maximiliano Rosas: hermanos Ñanco Pérez habrían huido a Argentina por paso no habilitado en La Araucanía",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Wed, 09 Dec 2026 01:05:54 +0000",
+      "url": "https://cambio21.cl/uncategorized/crimen-de-estudiante-de-la-uc-maximiliano-rosas-hermanos-nanco-perez-habrian-huido-a-argentina-por-paso-no-habilitado-en-la-araucania"
     },
     {
       "title": "Recuperar el sentido de la realidad. Por Eduardo Saffirio Suárez, Abogado",
@@ -113,34 +141,6 @@
       "category": "politica",
       "published": "Tue, 08 Dec 2026 15:50:44 +0000",
       "url": "https://cambio21.cl/politica/caso-bellavista-ministro-martin-arrau-defiende-resultados-del-plan-de-seguridad-y-confirma-que-reforzaran-los-operativos-tras-crimen-de-maximiliano-rosas"
-    },
-    {
-      "title": "La extrema derecha rompe una barrera histórica en Alemania y lleva a la AfD al gobierno regional por primera vez desde la Segunda Guerra Mundial",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Tue, 08 Dec 2026 14:01:29 +0000",
-      "url": "https://cambio21.cl/el-mundo/la-extrema-derecha-rompe-una-barrera-historica-en-alemania-y-lleva-a-la-afd-al-gobierno-regional-por-primera-vez-desde-la-segunda-guerra-mundial"
-    },
-    {
-      "title": "José Antonio Kast tendría definido al sucesor de Iván Poduje en el Ministerio de Vivienda y Guillermo Rolando asumiría la cartera",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Tue, 08 Dec 2026 11:51:03 +0000",
-      "url": "https://cambio21.cl/politica/jose-antonio-kast-tendria-definido-al-sucesor-de-ivan-poduje-en-el-ministerio-de-vivienda-y-guillermo-rolando-asumiria-la-cartera"
-    },
-    {
-      "title": "Lionel Messi reveló cómo la muerte de su padre marcó su temporada 2026 y afectó su rendimiento en el Inter Miami",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Tue, 08 Dec 2026 11:45:06 +0000",
-      "url": "https://cambio21.cl/deportes/lionel-messi-revelo-como-la-muerte-de-su-padre-marco-su-temporada-2026-y-afecto-su-rendimiento-en-el-inter-miami"
-    },
-    {
-      "title": "Justicia mantiene a Luis Hermosilla en prisión preventiva y querellantes anuncian que ampliarán acción contra Andrés Chadwick",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Tue, 08 Dec 2026 11:40:19 +0000",
-      "url": "https://cambio21.cl/pais/justicia-mantiene-a-luis-hermosilla-en-prision-preventiva-y-querellantes-anuncian-que-ampliaran-accion-contra-andres-chadwick"
     },
     {
       "title": "Qué hacer en Santiago: tres restaurantes para recuperar los sabores de la cocina chilena tradicional",
