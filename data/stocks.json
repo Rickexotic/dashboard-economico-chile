@@ -1,6 +1,187 @@
 {
   "meta": {
-    "lastUpdate": "2026-12-16 05:38 UTC"
+    "lastUpdate": "2026-12-16 20:50 UTC"
   },
-  "stocks": []
+  "stocks": [
+    {
+      "ticker": "SQM-B",
+      "empresa": "Sociedad Química y Minera",
+      "sector": "Minería",
+      "precio": 49200.0,
+      "cambioPct": 0.82,
+      "cambioClp": 398.0,
+      "up": true
+    },
+    {
+      "ticker": "COPEC",
+      "empresa": "Empresas Copec",
+      "sector": "Energía",
+      "precio": 6375.0,
+      "cambioPct": -1.62,
+      "cambioClp": -105.0,
+      "up": false
+    },
+    {
+      "ticker": "CMPC",
+      "empresa": "CMPC",
+      "sector": "Forestal",
+      "precio": 923.0,
+      "cambioPct": -2.84,
+      "cambioClp": -27.0,
+      "up": false
+    },
+    {
+      "ticker": "BCI",
+      "empresa": "Banco BCI",
+      "sector": "Bancos",
+      "precio": 58634.0,
+      "cambioPct": -0.96,
+      "cambioClp": -566.0,
+      "up": false
+    },
+    {
+      "ticker": "BSANTANDER",
+      "empresa": "Banco Santander Chile",
+      "sector": "Bancos",
+      "precio": 77.65,
+      "cambioPct": -1.4,
+      "cambioClp": -1.1,
+      "up": false
+    },
+    {
+      "ticker": "FALABELLA",
+      "empresa": "Falabella",
+      "sector": "Retail",
+      "precio": 6460.0,
+      "cambioPct": -2.71,
+      "cambioClp": -180.0,
+      "up": false
+    },
+    {
+      "ticker": "CENCOSUD",
+      "empresa": "Cencosud",
+      "sector": "Retail",
+      "precio": 1680.1,
+      "cambioPct": 0.48,
+      "cambioClp": 8.1,
+      "up": true
+    },
+    {
+      "ticker": "RIPLEY",
+      "empresa": "Ripley",
+      "sector": "Retail",
+      "precio": 429.39,
+      "cambioPct": 0.21,
+      "cambioClp": 0.89,
+      "up": true
+    },
+    {
+      "ticker": "ENELAM",
+      "empresa": "Enel Américas",
+      "sector": "Utilities",
+      "precio": 79.5,
+      "cambioPct": 1.21,
+      "cambioClp": 0.95,
+      "up": true
+    },
+    {
+      "ticker": "ENELCHILE",
+      "empresa": "Enel Chile",
+      "sector": "Utilities",
+      "precio": 85.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
+    },
+    {
+      "ticker": "ANDINA-B",
+      "empresa": "Embotelladora Andina",
+      "sector": "Consumo",
+      "precio": 4819.0,
+      "cambioPct": 0.82,
+      "cambioClp": 39.0,
+      "up": true
+    },
+    {
+      "ticker": "IAM",
+      "empresa": "Inversiones Aguas Metropolitanas",
+      "sector": "Utilities",
+      "precio": 900.61,
+      "cambioPct": 0.97,
+      "cambioClp": 8.61,
+      "up": true
+    },
+    {
+      "ticker": "AGUAS-A",
+      "empresa": "Aguas Andinas",
+      "sector": "Utilities",
+      "precio": 324.5,
+      "cambioPct": 2.69,
+      "cambioClp": 8.5,
+      "up": true
+    },
+    {
+      "ticker": "CAP",
+      "empresa": "CAP",
+      "sector": "Minería",
+      "precio": 3520.0,
+      "cambioPct": 9.49,
+      "cambioClp": 305.0,
+      "up": true
+    },
+    {
+      "ticker": "SONDA",
+      "empresa": "SONDA",
+      "sector": "Tecnología",
+      "precio": 250.53,
+      "cambioPct": -2.9,
+      "cambioClp": -7.47,
+      "up": false
+    },
+    {
+      "ticker": "PARAUCO",
+      "empresa": "Parque Arauco",
+      "sector": "Inmobiliario",
+      "precio": 3620.0,
+      "cambioPct": -1.18,
+      "cambioClp": -43.1,
+      "up": false
+    },
+    {
+      "ticker": "MALLPLAZA",
+      "empresa": "Mallplaza",
+      "sector": "Inmobiliario",
+      "precio": 3401.1,
+      "cambioPct": -3.11,
+      "cambioClp": -109.3,
+      "up": false
+    },
+    {
+      "ticker": "VAPORES",
+      "empresa": "Compañía Sud Americana de Vapores",
+      "sector": "Transporte",
+      "precio": 49.28,
+      "cambioPct": -0.54,
+      "cambioClp": -0.27,
+      "up": false
+    },
+    {
+      "ticker": "CCU",
+      "empresa": "Compañía Cervecerías Unidas",
+      "sector": "Consumo",
+      "precio": 4920.0,
+      "cambioPct": 1.76,
+      "cambioClp": 85.0,
+      "up": true
+    },
+    {
+      "ticker": "CONCHATORO",
+      "empresa": "Viña Concha y Toro",
+      "sector": "Consumo",
+      "precio": 892.5,
+      "cambioPct": 1.42,
+      "cambioClp": 12.5,
+      "up": true
+    }
+  ]
 }
