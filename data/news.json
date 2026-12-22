@@ -1,7 +1,21 @@
 {
-  "lastUpdate": "2026-12-21 22:17 UTC",
+  "lastUpdate": "2026-12-22 01:14 UTC",
   "totalArticles": 30,
   "news": [
+    {
+      "title": "Protesta frente a oficinas de Anglo American en Las Condes por contaminación en el Mapocho deja detenidos y enfrentamientos con carabineros",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Tue, 22 Dec 2026 00:36:57 +0000",
+      "url": "https://www.theclinic.cl/2026/12/21/protesta-frente-a-oficinas-de-anglo-american-en-las-condes-por-contaminacion-en-el-mapocho-deja-detenidos-y-enfrentamientos-con-carabineros/"
+    },
+    {
+      "title": "Corte de Santiago confirma multa de $305 millones contra Esval por verter 17 mil m³ de aguas servidas en Quilpué",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Mon, 21 Dec 2026 23:46:22 +0000",
+      "url": "https://www.theclinic.cl/2026/12/21/corte-de-santiago-confirma-multa-de-305-millones-contra-esval-por-verter-17-mil-m%c2%b3-de-aguas-servidas-en-quilpue/"
+    },
     {
       "title": "Los cinco tempestuosos meses de Felipe Rau en la gerencia general de Los Bronces",
       "source": "The Clinic",
@@ -59,20 +73,6 @@
       "url": "https://www.theclinic.cl/2026/12/21/desde-conciertos-de-villancicos-hasta-la-caravana-de-coca-cola-cinco-panoramas-gratuitos-de-navidad-en-santiago/"
     },
     {
-      "title": "El día en que el furgón dejó de ser un auto: la apuesta robótica de Kia rumbo a CES 2027",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Mon, 21 Dec 2026 20:55:56 +0000",
-      "url": "https://www.theclinic.cl/2026/12/21/kia-en-ces-2027-pbv-robotica-ia-easy-swap/"
-    },
-    {
-      "title": "“Temas de seguridad”: La razón por la que Anglo American dejó plantado al ministro de Minería en medio de la emergencia en río Mapocho",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Mon, 21 Dec 2026 20:48:36 +0000",
-      "url": "https://www.theclinic.cl/2026/12/21/temas-de-seguridad-la-razon-por-la-que-anglo-american-dejo-plantado-al-ministro-de-mineria-en-medio-de-la-emergencia-en-rio-mapocho/"
-    },
-    {
       "title": "VIDEO: Protesta contra Anglo American y Los Bronces termina con incidentes, daños al Ministerio del Medio Ambiente y detenidos en Santiago",
       "source": "Cambio21",
       "category": "politica",
@@ -101,7 +101,7 @@
       "url": "https://cambio21.cl/pais/un-chiste-anglo-american-arriesga-multa-por-crisis-que-equivale-a-menos-de-dos-dias-de-sus-ganancias"
     },
     {
-      "title": "Schalper descarta retrasar la Ley de 40 Horas, pero impulsa jornadas laborales más extensas en ciertos períodos del año",
+      "title": "Schalper se retracta y descarta retrasar la Ley de 40 Horas, pero impulsa jornadas laborales más extensas en ciertos períodos del año",
       "source": "Cambio21",
       "category": "politica",
       "published": "Mon, 21 Dec 2026 15:27:39 +0000",
@@ -136,11 +136,18 @@
       "url": "https://cambio21.cl/el-mundo/muere-a-los-92-anos-el-famoso-frankie-valli-la-legendaria-voz-de-the-four-seasons"
     },
     {
-      "title": "“Lo de ayer en Senapred fue vergonzoso”: Orrego arremete contra el Gobierno tras incómodo silencio de ministros por derrame de químicos en el río Mapocho",
+      "title": "Lo de los ministros y subsecretarios que no respondieron “fue vergonzoso”: Orrego arremete contra el Gobierno tras incómodo silencio de ministros por derrame de químicos en el río Mapocho",
       "source": "Cambio21",
       "category": "politica",
       "published": "Mon, 21 Dec 2026 13:26:31 +0000",
       "url": "https://cambio21.cl/pais/lo-de-ayer-en-senapred-fue-vergonzoso-orrego-arremete-contra-el-gobierno-tras-incomodo-silencio-de-ministros-por-derrame-de-quimicos-en-el-rio-mapocho"
+    },
+    {
+      "title": "Manifestantes protestan en el exterior de las oficinas de Anglo American",
+      "source": "La Nación",
+      "category": "general",
+      "published": "Tue, 22 Dec 2026 00:52:01 +0000",
+      "url": "https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/"
     },
     {
       "title": "Orrego y 18 alcaldes piden al Gobierno intervenir Los Bronces",
@@ -204,13 +211,6 @@
       "category": "general",
       "published": "Mon, 21 Dec 2026 19:38:40 +0000",
       "url": "https://www.lanacion.cl/que-hacer-en-arica-descubre-los-proximos-panoramas-con-festivales-musica-y-actividades-culturales/"
-    },
-    {
-      "title": "Condenan a cadena perpetua a exconcejal conservador que drogó a su esposa para que desconocidos la violaran en Reino Unido",
-      "source": "La Nación",
-      "category": "general",
-      "published": "Mon, 21 Dec 2026 19:37:38 +0000",
-      "url": "https://www.lanacion.cl/condenan-a-cadena-perpetua-a-exconcejal-conservador-que-drogo-a-su-esposa-para-que-desconocidos-la-violaran-en-reino-unido/"
     }
   ]
 }
