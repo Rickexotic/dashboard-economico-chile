@@ -1,187 +1,187 @@
 {
   "meta": {
-    "lastUpdate": "2026-12-24 18:23 UTC"
+    "lastUpdate": "2026-12-25 18:24 UTC"
   },
   "stocks": [
     {
       "ticker": "SQM-B",
       "empresa": "Sociedad Química y Minera",
       "sector": "Minería",
-      "precio": 49510.0,
-      "cambioPct": -0.74,
-      "cambioClp": -370.0,
-      "up": false
+      "precio": 49880.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "COPEC",
       "empresa": "Empresas Copec",
       "sector": "Energía",
-      "precio": 6218.0,
-      "cambioPct": -1.63,
-      "cambioClp": -103.0,
-      "up": false
+      "precio": 6321.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "CMPC",
       "empresa": "CMPC",
       "sector": "Forestal",
-      "precio": 905.0,
-      "cambioPct": -2.06,
-      "cambioClp": -19.0,
-      "up": false
+      "precio": 924.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "BCI",
       "empresa": "Banco BCI",
       "sector": "Bancos",
-      "precio": 59790.0,
-      "cambioPct": -1.84,
-      "cambioClp": -1120.0,
-      "up": false
+      "precio": 60910.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "BSANTANDER",
       "empresa": "Banco Santander Chile",
       "sector": "Bancos",
-      "precio": 78.4,
-      "cambioPct": -1.37,
-      "cambioClp": -1.09,
-      "up": false
+      "precio": 79.49,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "FALABELLA",
       "empresa": "Falabella",
       "sector": "Retail",
-      "precio": 6320.0,
-      "cambioPct": -1.27,
-      "cambioClp": -81.0,
-      "up": false
+      "precio": 6401.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "CENCOSUD",
       "empresa": "Cencosud",
       "sector": "Retail",
-      "precio": 1559.0,
-      "cambioPct": -8.56,
-      "cambioClp": -146.0,
-      "up": false
+      "precio": 1705.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "RIPLEY",
       "empresa": "Ripley",
       "sector": "Retail",
-      "precio": 424.99,
-      "cambioPct": 0.47,
-      "cambioClp": 1.99,
+      "precio": 423.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
       "up": true
     },
     {
       "ticker": "ENELAM",
       "empresa": "Enel Américas",
       "sector": "Utilities",
-      "precio": 81.51,
-      "cambioPct": 2.02,
-      "cambioClp": 1.61,
+      "precio": 79.9,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
       "up": true
     },
     {
       "ticker": "ENELCHILE",
       "empresa": "Enel Chile",
       "sector": "Utilities",
-      "precio": 84.0,
-      "cambioPct": -2.61,
-      "cambioClp": -2.25,
-      "up": false
+      "precio": 86.25,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "ANDINA-B",
       "empresa": "Embotelladora Andina",
       "sector": "Consumo",
-      "precio": 4792.9,
-      "cambioPct": 0.13,
-      "cambioClp": 6.4,
+      "precio": 4786.5,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
       "up": true
     },
     {
       "ticker": "IAM",
       "empresa": "Inversiones Aguas Metropolitanas",
       "sector": "Utilities",
-      "precio": 889.99,
-      "cambioPct": -0.0,
-      "cambioClp": -0.01,
-      "up": false
+      "precio": 890.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "AGUAS-A",
       "empresa": "Aguas Andinas",
       "sector": "Utilities",
-      "precio": 313.0,
-      "cambioPct": -2.36,
-      "cambioClp": -7.57,
-      "up": false
+      "precio": 320.57,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "CAP",
       "empresa": "CAP",
       "sector": "Minería",
-      "precio": 3174.0,
-      "cambioPct": -7.46,
-      "cambioClp": -256.0,
-      "up": false
+      "precio": 3430.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "SONDA",
       "empresa": "SONDA",
       "sector": "Tecnología",
-      "precio": 245.07,
-      "cambioPct": -1.97,
-      "cambioClp": -4.93,
-      "up": false
+      "precio": 250.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "PARAUCO",
       "empresa": "Parque Arauco",
       "sector": "Inmobiliario",
-      "precio": 3575.9,
-      "cambioPct": -0.26,
-      "cambioClp": -9.2,
-      "up": false
+      "precio": 3585.1,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "MALLPLAZA",
       "empresa": "Mallplaza",
       "sector": "Inmobiliario",
-      "precio": 3292.7,
-      "cambioPct": -0.25,
-      "cambioClp": -8.4,
-      "up": false
+      "precio": 3301.1,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "VAPORES",
       "empresa": "Compañía Sud Americana de Vapores",
       "sector": "Transporte",
-      "precio": 47.9,
-      "cambioPct": 0.59,
-      "cambioClp": 0.28,
+      "precio": 47.62,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
       "up": true
     },
     {
       "ticker": "CCU",
       "empresa": "Compañía Cervecerías Unidas",
       "sector": "Consumo",
-      "precio": 4763.8,
-      "cambioPct": -3.08,
-      "cambioClp": -151.2,
-      "up": false
+      "precio": 4915.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     },
     {
       "ticker": "CONCHATORO",
       "empresa": "Viña Concha y Toro",
       "sector": "Consumo",
-      "precio": 880.0,
-      "cambioPct": -1.12,
-      "cambioClp": -10.0,
-      "up": false
+      "precio": 890.0,
+      "cambioPct": 0.0,
+      "cambioClp": 0.0,
+      "up": true
     }
   ]
 }
