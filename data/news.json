@@ -1,7 +1,28 @@
 {
-  "lastUpdate": "2026-12-29 21:38 UTC",
+  "lastUpdate": "2026-12-30 00:17 UTC",
   "totalArticles": 30,
   "news": [
+    {
+      "title": "Bancos advierten dificultades para bloquear pagos a apuestas online y piden a la autoridad detallar criterios",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Tue, 29 Dec 2026 22:40:00 +0000",
+      "url": "https://www.theclinic.cl/2026/12/29/bancos-advierten-dificultades-para-bloquear-pagos-a-apuestas-online-y-piden-a-la-autoridad-detallar-criterios/"
+    },
+    {
+      "title": "Minsal informa de alerta alimentaria internacional por presencia de semilla tóxica en una marca de pimienta comercializada en Chile",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Tue, 29 Dec 2026 22:03:21 +0000",
+      "url": "https://www.theclinic.cl/2026/12/29/minsal-informa-de-alerta-alimentaria-internacional-por-presencia-de-semilla-toxica-en-una-marca-de-pimienta-comercializada-en-chile/"
+    },
+    {
+      "title": "Nissan X-Trail e-Power: 1.300 km al volante, ¿vale la pena pagar el extra eléctrico?",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Tue, 29 Dec 2026 21:51:24 +0000",
+      "url": "https://www.theclinic.cl/2026/12/29/nissan-x-trail-e-power-prueba-de-manejo-chile/"
+    },
     {
       "title": "“Se encuentra estable dentro de su gravedad”: Quién es la trombonista que está en la UCI tras recibir un perdigón en su cuello en marcha contra Anglo American",
       "source": "The Clinic",
@@ -52,25 +73,18 @@
       "url": "https://www.theclinic.cl/2026/12/29/incumplimiento-de-fiscalia-frena-el-caso-imperio-amsterdam-los-44-imputados-quedan-sin-medidas-cautelares-tras-sobreseimiento-temporal/"
     },
     {
-      "title": "Claro Chile gana premio por su modelo de gestión del talento",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Tue, 29 Dec 2026 21:05:11 +0000",
-      "url": "https://www.theclinic.cl/2026/12/29/claro-chile-premio-gestion-del-talento/"
+      "title": "Presidentes de Colo Colo y la U por prohibición a casas de apuestas en línea: “Nos afecta seriamente a todos los clubes de Chile”",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Tue, 29 Dec 2026 22:13:24 +0000",
+      "url": "https://www.cambio21.cl/pais/presidentes-de-colo-colo-y-la-u-por-prohibicion-a-casas-de-apuestas-en-linea-nos-afecta-seriamente-a-todos-los-clubes-de-chile"
     },
     {
-      "title": "¿Qué es vinculación con el medio de una universidad y su impacto?",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Tue, 29 Dec 2026 20:26:43 +0000",
-      "url": "https://www.theclinic.cl/2026/12/29/vinculacion-con-el-medio-universidad-impacto/"
-    },
-    {
-      "title": "Lexus TZ 450e: el salón rodante eléctrico que apuesta por la calma antes que el vértigo",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Tue, 29 Dec 2026 20:25:22 +0000",
-      "url": "https://www.theclinic.cl/2026/12/29/lexus-tz-450e-cronica-suv-electrico-tres-filas/"
+      "title": "Remezón en caso Amsterdam: tribunal decreta sobreseimiento temporal y deja sin medidas cautelares a Camilo Huerta en investigación por tráfico de marihuana",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Tue, 29 Dec 2026 22:03:37 +0000",
+      "url": "https://www.cambio21.cl/pais/remezon-en-caso-amsterdam-tribunal-decreta-sobreseimiento-temporal-y-deja-sin-medidas-cautelares-a-camilo-huerta-en-investigacion-por-trafico-de-marihuana"
     },
     {
       "title": "Desempleo en Brasil alcanza su nivel más bajo desde 2012 mientras Lula prepara su nuevo mandato",
@@ -127,20 +141,6 @@
       "category": "mercados",
       "published": "Tue, 29 Dec 2026 17:39:53 +0000",
       "url": "https://www.cambio21.cl/tendencias/como-funciona-el-mercado-de-las-bitcoin-para-usuarios-de-chile"
-    },
-    {
-      "title": "De las empresas de tecnología, las escuelas de fútbol y otras: el costo de prohibir sin medir las consecuencias. Por Rodrigo Múñoz, Abogado",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Tue, 29 Dec 2026 17:21:01 +0000",
-      "url": "https://www.cambio21.cl/opinion/de-las-empresas-de-tecnologia-las-escuelas-de-futbol-y-otras-el-costo-de-prohibir-sin-medir-las-consecuencias-por-rodrigo-munoz-abogado"
-    },
-    {
-      "title": "Kast define al sucesor de Cristián Muga en Enap y apuesta por un exgerente general para liderar la estatal",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Tue, 29 Dec 2026 17:07:42 +0000",
-      "url": "https://www.cambio21.cl/pais/kast-define-al-sucesor-de-cristian-muga-en-enap-y-apuesta-por-un-exgerente-general-para-liderar-la-estatal"
     },
     {
       "title": "Tiene 11 años y nació en EEUU: El niño que Mongolia entronizó como nuevo líder budista",
