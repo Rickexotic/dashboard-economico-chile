@@ -1,7 +1,49 @@
 {
-  "lastUpdate": "2027-01-01 00:09 UTC",
+  "lastUpdate": "2027-01-01 18:43 UTC",
   "totalArticles": 30,
   "news": [
+    {
+      "title": "“El sueño es que vamos a recuperar el Mapocho”: Ministro Mas asegura que no ‘bajarán la guardia’ ante contaminación del río",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Fri, 01 Jan 2027 17:42:33 +0000",
+      "url": "https://www.theclinic.cl/2027/01/01/el-sueno-es-que-vamos-a-recuperar-el-mapocho-ministro-mas-asegura-que-no-bajaran-la-guardia-ante-contaminacion-del-rio/"
+    },
+    {
+      "title": "Fiscalía confirma detención de futbolista Damián Pizarro tras protagonizar accidente de tránsito: familia afectada lo acusa de fugarse",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Fri, 01 Jan 2027 15:28:20 +0000",
+      "url": "https://www.theclinic.cl/2027/01/01/familia-acusa-a-futbolista-damian-pizarro-de-darse-a-la-fuga-tras-violento-choque/"
+    },
+    {
+      "title": "Un juicio, un dinosaurio gigante y Mon Laferte en versión circense: Ocho obras imperdibles de Santiago a Mil 2027",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Fri, 01 Jan 2027 15:00:00 +0000",
+      "url": "https://www.theclinic.cl/2027/01/01/un-juicio-un-dinosaurio-gigante-y-mon-laferte-en-version-circense-ocho-obras-imperdibles-de-santiago-a-mil-2027/"
+    },
+    {
+      "title": "Las críticas de Kaiser contra el gobierno: “La actitud pusilánime de la Moneda en materia de la libertad de Cuba es simplemente incomprensible”",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Fri, 01 Jan 2027 14:15:02 +0000",
+      "url": "https://www.theclinic.cl/2027/01/01/las-criticas-de-kaiser-contra-el-gobierno-la-actitud-pusilanime-de-la-moneda-en-materia-de-la-libertad-de-cuba-es-simplemente-incomprensible/"
+    },
+    {
+      "title": "“Estamos barajando dos hipótesis”: PDI investiga muerte de guardia durante balacera en supermercado de Puente Alto",
+      "source": "The Clinic",
+      "category": "mercados",
+      "published": "Fri, 01 Jan 2027 13:50:21 +0000",
+      "url": "https://www.theclinic.cl/2027/01/01/estamos-barajando-dos-hipotesis-pdi-investiga-muerte-de-guardia-durante-balacera-en-supermercado-de-puente-alto/"
+    },
+    {
+      "title": "¿Qué le espera a Chile en 2027? Expertos identifican siete grandes desafíos desde la economía hasta la inteligencia artificial",
+      "source": "The Clinic",
+      "category": "economia",
+      "published": "Fri, 01 Jan 2027 12:28:10 +0000",
+      "url": "https://www.theclinic.cl/2027/01/01/que-le-espera-a-chile-en-2027-expertos-identifican-siete-grandes-desafios-desde-la-economia-hasta-la-inteligencia-artificial/"
+    },
     {
       "title": "Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo",
       "source": "The Clinic",
@@ -31,46 +73,39 @@
       "url": "https://www.theclinic.cl/2026/12/31/teleferico-bicentenario-y-la-eterna-espera-que-podria-concluir-del-hospital-salvador-las-obras-mas-esperadas-para-2027-y-lo-que-quedo-pendiente-de-2026/"
     },
     {
-      "title": "Martín de los Santos sale en silencio de Santiago I tras pagar caución de $20 millones: tribunal le concedió arresto domiciliario",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 20:24:09 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/martin-de-los-santos-sale-en-silencio-de-santiago-i-tras-pagar-caucion-de-20-millones-tribunal-le-concedio-arresto-domiciliario/"
+      "title": "Por qué la economía está mal, cuáles son sus perspectivas para 2027. Por Víctor Salas. Profesor Economía U. de Santiago",
+      "source": "Cambio21",
+      "category": "economia",
+      "published": "Fri, 01 Jan 2027 15:06:42 +0000",
+      "url": "https://www.cambio21.cl/opinion/por-que-la-economia-esta-mal-cuales-son-sus-perspectivas-para-2027-por-victor-salas-profesor-economia-u-de-santiago"
     },
     {
-      "title": "Expulsiones de extranjeros se duplicaron en 2026 y fiscalizaciones migratorias aumentaron casi un 60%",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 20:16:59 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/gobierno-subio-fiscalizaciones-migratorias-expulsiones-2026/"
+      "title": "La CIA desmiente a Trump y concluye que drones cubanos no podrían haber alcanzado territorio estadounidense",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Fri, 01 Jan 2027 15:00:41 +0000",
+      "url": "https://www.cambio21.cl/tendencias/la-cia-desmiente-a-trump-y-concluye-que-drones-cubanos-no-podrian-haber-alcanzado-territorio-estadounidense"
     },
     {
-      "title": "El ascenso de Cristián Loewe, el asesor estrecho de Alvarado que llega a la Segegob de Arenas",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 20:00:00 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/el-ascenso-de-cristian-loewe-el-asesor-estrecho-de-alvarado-que-llega-a-la-segegob-de-arenas/"
+      "title": "Raúl Castro rompe el silencio tras ataque de EEUU a Cuba y en aniversario de la revolución: “Venceremos todos los obstáculos",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Fri, 01 Jan 2027 14:57:06 +0000",
+      "url": "https://www.cambio21.cl/el-mundo/raul-castro-rompe-el-silencio-tras-ataque-de-eeuu-a-cuba-venceremos-todos-los-obstaculos"
     },
     {
-      "title": "El auto eléctrico sin batería propia: ¿la nueva teleserie de Leapmotor y CATL?",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 20:00:00 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/auto-electrico-sin-bateria-leapmotor-catl-choco-swap/"
+      "title": "Kast y su mensaje de Año Nuevo en cadena nacional: “El 2027 será el año del crecimiento y del empleo”",
+      "source": "Cambio21",
+      "category": "economia",
+      "published": "Fri, 01 Jan 2027 14:42:37 +0000",
+      "url": "https://www.cambio21.cl/politica/kast-y-su-mensaje-de-ano-nuevo-en-cadena-nacional-el-2027-sera-el-ano-del-crecimiento-y-del-empleo"
     },
     {
-      "title": "Bono de Apoyo a la Niñez: revisa quiénes lo recibirán, cuánto dinero contempla y desde cuándo se pagará el beneficio",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 19:34:08 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/bono-de-apoyo-a-la-ninez-revisa-quienes-lo-recibiran-cuanto-dinero-contempla-y-desde-cuando-se-pagara-el-beneficio/"
-    },
-    {
-      "title": "Kast vuelve a nombrar un embajador político: Miguel Mellado, exdiputado RN, llega a Portugal",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 19:31:36 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/kast-vuelve-a-nombrar-un-embajador-politico-miguel-mellado-exdiputado-rn-llega-a-portugal/"
+      "title": "Gabriel Boric viajó a San Felipe para visitar a diputada Francisca Bello hospitalizada por un cáncer: exPresidente le dedicó emotivo mensaje",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Fri, 01 Jan 2027 14:31:20 +0000",
+      "url": "https://www.cambio21.cl/politica/gabriel-boric-viajo-a-san-felipe-para-visitar-a-diputada-francisca-bello-hospitalizada-por-un-cancer-expresidente-le-dedico-emotivo-mensaje"
     },
     {
       "title": "El ataque a Cuba: una nueva fractura entre EE. UU. y sus aliados de la OTAN en el Consejo de Seguridad",
@@ -106,41 +141,6 @@
       "category": "politica",
       "published": "Thu, 31 Dec 2026 18:40:38 +0000",
       "url": "https://www.cambio21.cl/pais/de-mal-en-peor-superintendente-de-la-sma-represento-a-collahuasi-antes-de-asumir-el-cargo-y-hoy-encabeza-investigacion-contra-anglo-american-por-contaminacion-del-rio-mapocho"
-    },
-    {
-      "title": "Alexis Sánchez prepara su salida del CF Montreal y Universidad de Chile aparece como posible destino para su regreso al fútbol chileno",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 18:11:57 +0000",
-      "url": "https://www.cambio21.cl/deportes/alexis-sanchez-prepara-su-salida-del-cf-montreal-y-universidad-de-chile-aparece-como-posible-destino-para-su-regreso-al-futbol-chileno"
-    },
-    {
-      "title": "Tragedia en Paine: incendio arrasó tres viviendas y dejó cuatro personas fallecidas, entre ellas un niño de tres años",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 16:52:58 +0000",
-      "url": "https://www.cambio21.cl/tendencias/tragedia-en-paine-incendio-arraso-tres-viviendas-y-dejo-cuatro-personas-fallecidas-entre-ellas-un-nino-de-tres-anos"
-    },
-    {
-      "title": "Senadora Camila Flores se sienta al lado de nuevo fiscal que la investigará por la “cuota Flores” y el exfiscal Carlos Gajardo asegura que “es una falta de criterio”",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 16:29:02 +0000",
-      "url": "https://www.cambio21.cl/pais/senadora-camila-flores-se-sienta-al-lado-de-nuevo-fiscal-que-la-investigara-por-la-cuota-flores-y-el-exfiscal-carlos-gajardo-asegura-que-es-una-falta-de-criterio"
-    },
-    {
-      "title": "Gobierno evalúa acciones legales contra joven que resultó herida en manifestación y exige disculpas por acusaciones contra Carabineros",
-      "source": "Cambio21",
-      "category": "mercados",
-      "published": "Thu, 31 Dec 2026 16:07:19 +0000",
-      "url": "https://www.cambio21.cl/politica/gobierno-evalua-acciones-legales-contra-joven-que-resulto-herida-en-manifestacion-y-exige-disculpas-por-acusaciones-contra-carabineros"
-    },
-    {
-      "title": "“No soy vocero de nadie”: Embajador Ergas vuelve a Chile sin arrepentirse de sus elogios a Trump y el Gobierno respalda su continuidad",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 14:56:43 +0000",
-      "url": "https://www.cambio21.cl/politica/no-soy-vocero-de-nadie-embajador-ergas-vuelve-a-chile-sin-arrepentirse-de-sus-elogios-a-trump-y-el-gobierno-respalda-su-continuidad"
     },
     {
       "title": "Qué hacer en Santiago: dónde comer mariscal y disfrutar de la cocina chilena del mar",
