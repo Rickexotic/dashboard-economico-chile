@@ -1,7 +1,21 @@
 {
-  "lastUpdate": "2027-01-01 18:43 UTC",
+  "lastUpdate": "2027-01-01 21:29 UTC",
   "totalArticles": 30,
   "news": [
+    {
+      "title": "A los 40 años: Vozinha, el arquero de Colo-Colo, fue elegido Futbolista del Año 2026 por The Guardian",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Fri, 01 Jan 2027 20:36:20 +0000",
+      "url": "https://www.theclinic.cl/2027/01/01/a-los-40-anos-vozinha-el-arquero-de-colo-colo-fue-elegido-futbolista-del-ano-2026-por-the-guardian/"
+    },
+    {
+      "title": "Demandan a SKIMS por quemaduras químicas atribuidas a un sostén push-up: la marca de Kim Kardashian niega los cargos",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Fri, 01 Jan 2027 19:38:00 +0000",
+      "url": "https://www.theclinic.cl/2027/01/01/demandan-a-skims-por-quemaduras-quimicas-atribuidas-a-un-sosten-push-up-la-marca-de-kim-kardashian-niega-los-cargos/"
+    },
     {
       "title": "“El sueño es que vamos a recuperar el Mapocho”: Ministro Mas asegura que no ‘bajarán la guardia’ ante contaminación del río",
       "source": "The Clinic",
@@ -59,18 +73,18 @@
       "url": "https://www.theclinic.cl/2026/12/31/carabineros-abrira-500-cupos-nuevos-para-postulantes-con-titulos-tecnicos-a-partir-de-este-2027/"
     },
     {
-      "title": "Desde Bachelet y Boric hasta Vodanovic y Orrego: los liderazgos que busca potenciar la izquierda de cara a 2027",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 20:30:00 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/desde-bachelet-y-boric-hasta-vodanovic-y-orrego-los-liderazgos-que-busca-potenciar-la-izquierda-de-cara-a-2027/"
+      "title": "Trump “descubre” antigua ley “anticomunista” para perseguir a los simpatizantes de Cuba en Estados Unidos",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Fri, 01 Jan 2027 19:34:59 +0000",
+      "url": "https://www.cambio21.cl/el-mundo/trump-descubre-antigua-ley-anticomunista-para-perseguir-a-los-simpatizantes-de-cuba-en-estados-unidos"
     },
     {
-      "title": "Teleférico Bicentenario y la eterna espera que podría concluir del Hospital Salvador: las obras más esperadas para 2027 y lo que quedó pendiente de 2026",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 20:25:57 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/teleferico-bicentenario-y-la-eterna-espera-que-podria-concluir-del-hospital-salvador-las-obras-mas-esperadas-para-2027-y-lo-que-quedo-pendiente-de-2026/"
+      "title": "Presidente de los comunistas acusa a Kast de ser “obsecuente” con EEUU tras ataque a Cuba. Exige renuncia de embajador Ergas",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Fri, 01 Jan 2027 19:27:33 +0000",
+      "url": "https://www.cambio21.cl/pais/presidente-de-los-comunistas-acusa-a-kast-de-ser-obsecuente-con-eeuu-tras-ataque-a-cuba-exige-renuncia-de-embajador-ergas"
     },
     {
       "title": "Por qué la economía está mal, cuáles son sus perspectivas para 2027. Por Víctor Salas. Profesor Economía U. de Santiago",
@@ -127,20 +141,6 @@
       "category": "politica",
       "published": "Thu, 31 Dec 2026 22:41:10 +0000",
       "url": "https://www.cambio21.cl/politica/kast-nombra-tres-nuevos-embajadores-solo-uno-es-diplomatico-y-el-exdiputado-miguel-mellado-exrn-representara-a-chile-en-portugal-este-exparlamentario-fue-formalizado-por-trascender-una-conversacio"
-    },
-    {
-      "title": "Renunció delegado presidencial designado por Kast tras ser acusado de participar en cobro de coimas",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 22:26:11 +0000",
-      "url": "https://www.cambio21.cl/politica/renuncio-delegado-presidencial-designado-por-kast-tras-ser-acusado-de-participar-en-cobro-de-coimas"
-    },
-    {
-      "title": "De mal en peor. Superintendente de la SMA representó a Collahuasi cuyo dueño es Anglo American antes de asumir el cargo. Hoy encabeza investigación contra esa empresa por contaminación del río Mapocho",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 18:40:38 +0000",
-      "url": "https://www.cambio21.cl/pais/de-mal-en-peor-superintendente-de-la-sma-represento-a-collahuasi-antes-de-asumir-el-cargo-y-hoy-encabeza-investigacion-contra-anglo-american-por-contaminacion-del-rio-mapocho"
     },
     {
       "title": "Qué hacer en Santiago: dónde comer mariscal y disfrutar de la cocina chilena del mar",
