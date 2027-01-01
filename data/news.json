@@ -1,7 +1,14 @@
 {
-  "lastUpdate": "2026-12-31 21:06 UTC",
+  "lastUpdate": "2027-01-01 00:09 UTC",
   "totalArticles": 30,
   "news": [
+    {
+      "title": "Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo",
+      "source": "The Clinic",
+      "category": "general",
+      "published": "Thu, 31 Dec 2026 21:35:27 +0000",
+      "url": "https://www.theclinic.cl/2026/12/31/nueva-renuncia-en-el-gobierno-delegado-provincial-de-chacabuco-cristobal-saavedra-deja-el-cargo/"
+    },
     {
       "title": "Carabineros abrirá 500 cupos nuevos para postulantes con títulos técnicos a partir de este 2027",
       "source": "The Clinic",
@@ -66,14 +73,35 @@
       "url": "https://www.theclinic.cl/2026/12/31/kast-vuelve-a-nombrar-un-embajador-politico-miguel-mellado-exdiputado-rn-llega-a-portugal/"
     },
     {
-      "title": "“Una situación como Los Bronces requiere medidas extraordinarias”: Fiscalía firma convenio con la U. de Chile para apoyo científico ante delitos ambientales",
-      "source": "The Clinic",
-      "category": "general",
-      "published": "Thu, 31 Dec 2026 19:30:00 +0000",
-      "url": "https://www.theclinic.cl/2026/12/31/una-situacion-como-los-bronces-requiere-medidas-extraordinarias-fiscalia-firma-convenio-con-la-u-de-chile-para-apoyo-cientifico-ante-delitos-ambientales/"
+      "title": "El ataque a Cuba: una nueva fractura entre EE. UU. y sus aliados de la OTAN en el Consejo de Seguridad",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Thu, 31 Dec 2026 22:57:56 +0000",
+      "url": "https://www.cambio21.cl/el-mundo/el-ataque-a-cuba-una-nueva-fractura-entre-ee-uu-y-sus-aliados-de-la-otan-en-el-consejo-de-seguridad"
     },
     {
-      "title": "De mal en peor. Superintendente de la SMA representó a Collahuasi antes de asumir el cargo y hoy encabeza investigación contra Anglo American por contaminación del río Mapocho",
+      "title": "Rusia y Ucrania concretan un nuevo canje de 700 prisioneros en medio de la breve tregua de Año Nuevo",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Thu, 31 Dec 2026 22:54:26 +0000",
+      "url": "https://www.cambio21.cl/el-mundo/rusia-y-ucrania-concretan-un-nuevo-canje-de-700-prisioneros-en-medio-de-la-breve-tregua-de-ano-nuevo"
+    },
+    {
+      "title": "Kast nombra tres nuevos embajadores: solo uno es diplómatico y el exdiputado Miguel Mellado (exRN) representará a Chile en Portugal. Este exparlamentario fue formalizado por trascender una conversación privada con el exPresidente Boric",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Thu, 31 Dec 2026 22:41:10 +0000",
+      "url": "https://www.cambio21.cl/politica/kast-nombra-tres-nuevos-embajadores-solo-uno-es-diplomatico-y-el-exdiputado-miguel-mellado-exrn-representara-a-chile-en-portugal-este-exparlamentario-fue-formalizado-por-trascender-una-conversacio"
+    },
+    {
+      "title": "Renunció delegado presidencial designado por Kast tras ser acusado de participar en cobro de coimas",
+      "source": "Cambio21",
+      "category": "politica",
+      "published": "Thu, 31 Dec 2026 22:26:11 +0000",
+      "url": "https://www.cambio21.cl/politica/renuncio-delegado-presidencial-designado-por-kast-tras-ser-acusado-de-participar-en-cobro-de-coimas"
+    },
+    {
+      "title": "De mal en peor. Superintendente de la SMA representó a Collahuasi cuyo dueño es Anglo American antes de asumir el cargo. Hoy encabeza investigación contra esa empresa por contaminación del río Mapocho",
       "source": "Cambio21",
       "category": "politica",
       "published": "Thu, 31 Dec 2026 18:40:38 +0000",
@@ -113,34 +141,6 @@
       "category": "politica",
       "published": "Thu, 31 Dec 2026 14:56:43 +0000",
       "url": "https://www.cambio21.cl/politica/no-soy-vocero-de-nadie-embajador-ergas-vuelve-a-chile-sin-arrepentirse-de-sus-elogios-a-trump-y-el-gobierno-respalda-su-continuidad"
-    },
-    {
-      "title": "Mina Los Bronces: ¿cuál es la responsabilidad de Codelco? Por Patricio Herman, Fundación Defendamos la Ciudad",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 14:50:55 +0000",
-      "url": "https://www.cambio21.cl/opinion/mina-los-bronces-cual-es-la-responsabilidad-de-codelco-por-patricio-herman-fundacion-defendamos-la-ciudad"
-    },
-    {
-      "title": "Ver Video. Revelan impactantes imágenes de los instantes previos al fatal accidente de lancha del arquero  del Santos y parte de su familia",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 14:45:30 +0000",
-      "url": "https://www.cambio21.cl/deportes/ver-video-revelan-impactantes-imagenes-de-los-instantes-previos-al-fatal-accidente-de-lancha-del-arquero-del-santos-y-parte-de-su-familia"
-    },
-    {
-      "title": "No sirvieron de nada el besamanos, la genuflexión y los elogios a Trump del embajador de Kast: Presidente de EEUU anuncia arancel del 15% a las importaciones de cobre y golpea duramente a la economía de Chile",
-      "source": "Cambio21",
-      "category": "economia",
-      "published": "Thu, 31 Dec 2026 14:28:49 +0000",
-      "url": "https://www.cambio21.cl/politica/no-sirvieron-de-nada-el-besamanos-la-genuflexion-y-los-elogios-a-trump-del-embajador-de-kast-presidente-de-eeuu-anuncia-arancel-del-15-a-las-importaciones-de-cobre-y-golpea-duramente-a-la-economia-d"
-    },
-    {
-      "title": "Mañalich presiona al Gobierno por crisis de Anglo American y exige cerrar Los Bronces bajo Estado de Catástrofe",
-      "source": "Cambio21",
-      "category": "politica",
-      "published": "Thu, 31 Dec 2026 13:48:22 +0000",
-      "url": "https://www.cambio21.cl/pais/manalich-presiona-al-gobierno-por-crisis-de-anglo-american-y-exige-cerrar-los-bronces-bajo-estado-de-catastrofe"
     },
     {
       "title": "Qué hacer en Santiago: dónde comer mariscal y disfrutar de la cocina chilena del mar",
